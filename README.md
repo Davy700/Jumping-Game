@@ -1,5 +1,5 @@
 # Jumping-Game
-This is my first game using Unity game engine. The player should jump onto the falling bricks, while avoiding falling down. The game ends when the player falls down or when too much bricks are stacked onto each other. The purpose is to achieve more and more points.
+This is my first game using Unity game engine. The player should jump onto the falling bricks, while avoiding falling down. The game ends when the player falls down or when too many bricks are stacked onto each other. The purpose is to achieve more and more points.
 
 # Controls
 - A - moving left
